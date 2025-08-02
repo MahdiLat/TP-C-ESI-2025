@@ -1,0 +1,287 @@
+
+2;Science;EASY;What gas do plants absorb from the atmosphere?;Oxygen | Carbon Dioxide;Carbon Dioxide
+3;Sports;HARD;Who holds the record for the most Olympic gold medals?; | ;Michael Phelps
+4;Technology;HARD;What programming language is used to build Android apps?; | ;Java
+5;Geography;EASY;What is the longest river in the world?;Amazon | Nile;Nile
+6;Science;HARD;What is the chemical formula of glucose?; | ;C6H12O6
+7;Geography;EASY;What continent is Brazil in?;Africa | South America;South America
+8;Sports;EASY;What color flag signals the end of a race in motorsports?;Red | Checkered;Checkered
+9;History;MEDIUM;When did the Cold War start?;1945 | 1947 | 1950 | 1955;1947
+10;Technology;HARD;What year was the first iPhone released?; | ;2007
+11;Sports;HARD;How long is a marathon (in km)?; | ;42.195
+12;Geography;MEDIUM;What is the largest desert in the world?;Sahara | Gobi | Antarctica | Kalahari;Antarctica
+13;Mathematics;MEDIUM;What is 15% of 200?;20 | 25 | 30 | 35;30
+14;Technology;EASY;What is the most widely used programming language?;Python | JavaScript;Python
+15;Mathematics;HARD;What is the sum of interior angles of a hexagon?; | ;720
+16;Science;EASY;What is the chemical symbol for oxygen?;O | O2;O
+17;History;HARD;Who was the last pharaoh of Egypt?; | ;Cleopatra
+18;History;EASY;What year did World War II end?;1945 | 1950;1945
+19;History;MEDIUM;Who was the first emperor of Rome?;Nero | Julius Caesar | Augustus | Constantine;Augustus
+20;Mathematics;MEDIUM;Solve for x: 5x = 25;2 | 5 | 7 | 10;5
+21;Geography;HARD;What is the smallest country in the world?; | ;Vatican City
+22;Science;HARD;What element has the highest atomic number in the periodic table?; | ;Oganesson
+23;Sports;MEDIUM;What is the length of an Olympic swimming pool (in meters)?;25 | 50 | 75 | 100;50
+24;History;EASY;Who discovered America in 1492?;Columbus | Magellan;Columbus
+25;Geography;EASY;What is the capital of France?;London | Paris;Paris
+26;Technology;EASY;What company created the iPhone?;Apple | Microsoft;Apple
+27;Geography;HARD;Which mountain is the tallest in the world?; | ;Everest
+28;History;EASY;Who was the first U.S. president?;George Washington | Abraham Lincoln;George Washington
+29;History;MEDIUM;Who was the first human to step on the Moon?;Buzz Aldrin | Yuri Gagarin | Neil Armstrong | John Glenn;Neil Armstrong
+30;Mathematics;MEDIUM;What is 12 × 8?;96 | 98 | 100 | 102;96
+31;Technology;HARD;What is Moore’s Law about?; | ;Doubling of transistors every two years
+32;Mathematics;HARD;Solve for x: x² - 4x + 4 = 0; | ;2
+33;Geography;MEDIUM;What is the largest ocean?;Atlantic | Indian | Pacific | Arctic;Pacific
+34;Sports;MEDIUM;Which country won the most FIFA World Cups?;Germany | Italy | Argentina | Brazil;Brazil
+35;Mathematics;EASY;What is the square root of 9?;2 | 3;3
+36;Technology;EASY;What does CPU stand for?;Central Processing Unit | Computer Processing Unit;Central Processing Unit
+37;Science;EASY;How many planets are in the solar system?;7 | 8;8
+38;Technology;MEDIUM;What does RAM stand for?;Read Access Memory | Random Access Memory | Remote Access Module | Rapid Application Mode;Random Access Memory
+39;Technology;MEDIUM;Who invented the World Wide Web?;Steve Jobs | Tim Berners-Lee | Bill Gates | Alan Turing;Tim Berners-Lee
+40;Sports;HARD;What is the only team in the NFL to go undefeated in a season?; | ;Miami Dolphins
+41;Science;MEDIUM;What is the hardest natural substance on Earth?;Gold | Iron | Diamond | Quartz;Diamond
+42;Science;MEDIUM;What is the primary gas in Earth's atmosphere?;Oxygen | Hydrogen | Carbon Dioxide | Nitrogen;Nitrogen
+43;Sports;EASY;In which sport do you score goals in a net?;Soccer | Tennis;Soccer
+44;Geography;MEDIUM;Which country has the most islands?;Norway | Sweden | Canada | Japan;Sweden
+45;Mathematics;EASY;What is 2+2?;3 | 4;4
+46;History;HARD;In which year did the French Revolution begin?; | ;1789
+47;Technology;MEDIUM;What is the name of the first electronic computer?;IBM | ENIAC | UNIVAC | Altair;ENIAC
+48;Sports;EASY;How many players are on a basketball team?;5 | 6;5
+49;Science;HARD;What is the speed of light in vacuum (m/s)?; | ;3.0 × 10^8
+50;Science;MEDIUM;What is the pH of pure water?;5 | 7 | 9 | 11;7
+51;History;HARD;What year did the Berlin Wall fall?; | ;1989
+52;Sports;MEDIUM;How many innings are in a standard baseball game?;7 | 8 | 9 | 10;9
+53;Mathematics;HARD;What is the derivative of x²?; | ;2x
+54;Geography;HARD;What is the deepest point in the ocean?; | ;Mariana Trench
+55;Art;EASY;Who painted the Mona Lisa?;Vincent van Gogh | Leonardo da Vinci;Leonardo da Vinci
+56;Literature;EASY;Who wrote 'Romeo and Juliet'?;Charles Dickens | William Shakespeare;William Shakespeare
+57;Music;HARD;Who composed 'The Four Seasons'?; | ;Antonio Vivaldi
+58;Physics;MEDIUM;What is the unit of force?;Newton | Pascal | Joule | Watt;Newton
+59;Art;HARD;Who painted 'The Starry Night'?; | ;Vincent van Gogh
+60;Literature;HARD;Which novel starts with 'Call me Ishmael'?; | ;Moby-Dick
+61;Music;EASY;What is the highest vocal range for a female singer?;Alto | Soprano;Soprano
+62;Physics;EASY;What is the force that pulls objects toward the Earth?;Friction | Gravity;Gravity
+63;Art;MEDIUM;Which artist is known for cutting off his ear?;Michelangelo | Vincent van Gogh;Vincent van Gogh
+64;Literature;MEDIUM;Who wrote '1984' and 'Animal Farm'?;George Orwell | Mark Twain | J.K. Rowling | Ernest Hemingway;George Orwell
+65;Music;MEDIUM;Which composer went deaf but continued to write music?;Mozart | Beethoven | Bach | Chopin;Beethoven
+66;Physics;HARD;What is the equation for Einstein’s theory of relativity?; | ;E=mc²
+67;Art;EASY;What material is used in marble sculptures?;Wood | Stone;Stone
+68;Literature;HARD;Who wrote 'Crime and Punishment'?; | ;Fyodor Dostoevsky
+69;Music;EASY;Which instrument has 88 keys?;Piano | Violin;Piano
+70;Physics;EASY;What do we measure in Watts?;Power | Speed;Power
+71;Art;MEDIUM;Who painted 'The Last Supper'?;Raphael | Leonardo da Vinci | Caravaggio | Rembrandt;Leonardo da Vinci
+72;Literature;MEDIUM;Who is the author of 'Pride and Prejudice'?;Jane Austen | Emily Brontë | Charles Dickens | Leo Tolstoy;Jane Austen
+73;Music;MEDIUM;Which famous rock band was founded by John Lennon?;Queen | The Beatles | Rolling Stones | Nirvana;The Beatles
+74;Physics;MEDIUM;What is the speed of sound in air (approx.)?;100 m/s | 343 m/s | 1000 m/s | 5000 m/s;343 m/s
+75;Art;HARD;Which painting features a woman with an enigmatic smile?; | ;Mona Lisa
+76;Literature;EASY;What is the name of the fictional detective created by Arthur Conan Doyle?;Hercule Poirot | Sherlock Holmes;Sherlock Holmes
+77;Music;HARD;Which symphony is known as 'Beethoven’s Ninth'?; | ;Ode to Joy
+78;Physics;EASY;What is the boiling point of water in Celsius?;90 | 100;100
+79;Art;MEDIUM;What is the term for a painting done on wet plaster?;Gouache | Fresco | Tempera | Encaustic;Fresco
+80;Literature;HARD;Who wrote 'The Divine Comedy'?; | ;Dante Alighieri
+81;Music;EASY;Which instrument uses a bow to produce sound?;Flute | Violin;Violin
+82;Physics;MEDIUM;What is the law stating that for every action, there is an equal and opposite reaction?;Boyle’s Law | Newton’s Third Law | Bernoulli’s Principle | Ohm’s Law;Newton’s Third Law
+83;Art;HARD;Which ancient Greek sculpture is missing its arms?; | ;Venus de Milo
+84;Literature;EASY;Who wrote 'The Adventures of Tom Sawyer'?;Mark Twain | Charles Dickens;Mark Twain
+85;Music;HARD;What is the musical term for gradually increasing in volume?; | ;Crescendo
+86;Physics;HARD;What is the Heisenberg Uncertainty Principle about?; | ;Limits of measuring position and momentum
+87;Art;EASY;What is the term for a painting made using only one color?;Impressionism | Monochrome;Monochrome
+88;Literature;MEDIUM;Who wrote 'To Kill a Mockingbird'?;Harper Lee | J.D. Salinger | George Orwell | John Steinbeck;Harper Lee
+89;Music;MEDIUM;What is the term for the speed of music?;Dynamics | Tempo | Pitch | Harmony;Tempo
+90;Physics;EASY;Which planet has the strongest gravitational pull?;Mars | Jupiter;Jupiter
+91;Mathematics;EASY;What is the square root of 16?;3 | 4;4
+92;Science;MEDIUM;What is the main gas that makes up Earth's atmosphere?;Oxygen | Nitrogen | Carbon Dioxide | Hydrogen;Nitrogen
+93;Sports;EASY;How many players are on a standard soccer team?;9 | 10 | 11 | 12;11
+94;Technology;HARD;What does GPU stand for?; | ;Graphics Processing Unit
+95;Geography;MEDIUM;Which U.S. state has the Grand Canyon?;California | Arizona | Nevada | Utah;Arizona
+96;History;EASY;Which country gifted the Statue of Liberty to the United States?;France | England;France
+97;Music;EASY;What is the name of the musical symbol that indicates silence?;Rest | Clef;Rest
+98;Physics;HARD;What is absolute zero in Kelvin?; | ;0K
+99;Art;EASY;Which artist is known for 'The Persistence of Memory'?;Salvador Dalí | Pablo Picasso;Salvador Dalí
+100;Literature;MEDIUM;Who wrote 'The Catcher in the Rye'?;J.D. Salinger | Mark Twain | F. Scott Fitzgerald | Ernest Hemingway;J.D. Salinger
+101;Mathematics;HARD;What is the limit of (1 + 1/n)^n as n approaches infinity?; | ;e
+102;Science;EASY;What is the chemical symbol for gold?;Au | Ag;Au
+103;Sports;MEDIUM;How long is a standard NBA basketball game?;40 minutes | 48 minutes | 60 minutes | 90 minutes;48 minutes
+104;Technology;EASY;What does USB stand for?;Universal Serial Bus | United System Band;Universal Serial Bus
+105;Geography;HARD;Which continent has the most countries?; | ;Africa
+106;History;HARD;Who was the first emperor of China?; | ;Qin Shi Huang
+107;Music;MEDIUM;Who was known as the 'King of Pop'?;Elvis Presley | Michael Jackson | Prince | Madonna;Michael Jackson
+108;Physics;EASY;What is the SI unit of energy?;Watt | Joule;Joule
+109;Art;MEDIUM;Which painter is famous for water lilies?;Van Gogh | Monet | Da Vinci | Matisse;Monet
+110;Literature;HARD;Who wrote 'Les Misérables'?; | ;Victor Hugo
+111;Mathematics;MEDIUM;What is the square root of 225?;10 | 15 | 20 | 25;15
+112;Science;MEDIUM;What is the most abundant element in the universe?;Oxygen | Hydrogen | Carbon | Helium;Hydrogen
+113;Sports;EASY;How many rings are there in the Olympic symbol?;4 | 5;5
+114;Technology;HARD;Who co-founded Microsoft with Bill Gates?; | ;Paul Allen
+115;Geography;EASY;Which ocean is the largest?;Atlantic | Pacific;Pacific
+116;History;MEDIUM;Which war ended with the Treaty of Versailles?;WWI | WWII | Cold War | Vietnam War;WWI
+117;Music;HARD;Who composed the opera 'The Magic Flute'?; | ;Wolfgang Amadeus Mozart
+118;Physics;MEDIUM;What subatomic particle has a negative charge?;Proton | Electron | Neutron | Photon;Electron
+119;Art;HARD;What is the art style of 'Guernica' by Picasso?; | ;Cubism
+120;Literature;EASY;Who wrote 'Alice’s Adventures in Wonderland'?;Lewis Carroll | J.R.R. Tolkien;Lewis Carroll
+121;Mathematics;HARD;What is the derivative of sin(x)?; | ;cos(x)
+122;Science;EASY;What is the hottest planet in the solar system?;Venus | Mercury;Venus
+123;Sports;MEDIUM;How many points is a touchdown worth in American football?;3 | 6 | 7 | 9;6
+124;Technology;EASY;What does HTTP stand for?;HyperText Transfer Protocol | High Tech Transmission Path;HyperText Transfer Protocol
+125;Geography;HARD;Which country has the most natural lakes?; | ;Canada
+126;History;HARD;Who was the U.S. president during the Great Depression and World War II?; | ;Franklin D. Roosevelt
+127;Music;EASY;What is the name of the musical notation that raises a note by a half step?;Flat | Sharp;Sharp
+128;Physics;HARD;What is the force that opposes motion?; | ;Friction
+129;Art;EASY;What is the technique of painting with melted wax?;Fresco | Encaustic;Encaustic
+130;Literature;MEDIUM;Who wrote 'Brave New World'?;Aldous Huxley | George Orwell | Ray Bradbury | H.G. Wells;Aldous Huxley
+131;Mathematics;EASY;What is 7 × 6?;42 | 48;42
+132;Science;MEDIUM;What is the chemical formula for table salt?;NaCl | H2O | CO2 | CH4;NaCl
+133;Sports;HARD;Who won the FIFA World Cup in 2018?; | ;France
+134;Technology;MEDIUM;Which company developed the first smartphone?;Apple | IBM | Samsung | Google;IBM
+135;Geography;EASY;Which country is known as the Land of the Rising Sun?;China | Japan;Japan
+136;History;MEDIUM;Who was the British Prime Minister during WWII?;Churchill | Chamberlain | Attlee | Thatcher;Churchill
+137;Music;HARD;What is the musical term for a slow tempo?; | ;Adagio
+138;Physics;EASY;What is the acceleration due to gravity on Earth (m/s²)?;9.8 | 10;9.8
+139;Art;MEDIUM;Who painted 'Girl with a Pearl Earring'?;Rembrandt | Vermeer | Rubens | Degas;Vermeer
+140;Literature;HARD;What is the real name of Mark Twain?; | ;Samuel Clemens
+141;Mathematics;MEDIUM;What is the greatest common divisor (GCD) of 18 and 24?;2 | 3 | 6 | 9;6
+142;Science;EASY;Which planet is closest to the Sun?;Mars | Mercury;Mercury
+143;Sports;EASY;What sport is played at Wimbledon?;Tennis | Golf;Tennis
+144;Technology;HARD;What does SSD stand for in computing?; | ;Solid State Drive
+145;Geography;HARD;Which African country has the highest population?; | ;Nigeria
+146;History;MEDIUM;What year did the Berlin Wall fall?;1985 | 1987 | 1989 | 1991;1989
+147;Music;EASY;Which instrument is commonly used in rock music?;Flute | Electric Guitar;Electric Guitar
+148;Physics;MEDIUM;What type of energy is stored in a stretched rubber band?;Kinetic | Potential | Thermal | Chemical;Potential
+149;Art;HARD;Which artist is known for painting 'The Birth of Venus'?; | ;Sandro Botticelli
+150;Literature;EASY;Which fictional detective lives at 221B Baker Street?;Hercule Poirot | Sherlock Holmes;Sherlock Holmes
+151;Mathematics;HARD;What is 7 factorial (7!)?; | ;5040
+152;Science;MEDIUM;What is the process by which plants make their own food?;Osmosis | Photosynthesis | Fermentation | Respiration;Photosynthesis
+153;Sports;MEDIUM;Which country won the first FIFA World Cup in 1930?;Brazil | Germany | Uruguay | Italy;Uruguay
+154;Technology;EASY;Which company created the Android operating system?;Google | Apple;Google
+155;Geography;MEDIUM;What is the capital of Brazil?;São Paulo | Rio de Janeiro | Brasília | Buenos Aires;Brasília
+156;History;HARD;Who was the first person to circumnavigate the globe?; | ;Ferdinand Magellan
+157;Music;HARD;Who wrote the opera 'Carmen'?; | ;Georges Bizet
+158;Physics;EASY;What is the unit of electrical resistance?;Volt | Ohm;Ohm
+159;Art;EASY;Which artist is famous for painting 'Sunflowers'?;Van Gogh | Monet;Van Gogh
+160;Literature;MEDIUM;Which Shakespeare play features a character named Hamlet?;Othello | Macbeth | Hamlet | Romeo and Juliet;Hamlet
+161;Mathematics;EASY;What is 3 squared?;6 | 9;9
+162;Science;EASY;What is the main function of red blood cells?;Carry oxygen | Fight infections;Carry oxygen
+163;Sports;HARD;Which team has won the most NBA championships?; | ;Boston Celtics
+164;Technology;MEDIUM;What does HTML stand for?;Hyper Text Markup Language | High Tech Machine Learning | Hyper Tool Modeling Language | Hyper Transfer Messaging Language;Hyper Text Markup Language
+165;Geography;EASY;Which country is home to the Great Wall?;Japan | China;China
+166;History;MEDIUM;What year did the Titanic sink?;1905 | 1910 | 1912 | 1915;1912
+167;Music;EASY;Who is known as the 'Queen of Pop'?;Madonna | Beyoncé;Madonna
+168;Physics;HARD;What is the second law of thermodynamics?; | ;Entropy increases over time
+169;Art;MEDIUM;What is the technique of painting on wet plaster?;Fresco | Tempera | Oil Painting | Watercolor;Fresco
+170;Literature;HARD;Who wrote 'The Brothers Karamazov'?; | ;Fyodor Dostoevsky
+171;Mathematics;MEDIUM;What is the value of π (pi) to three decimal places?;3.141 | 3.142 | 3.143 | 3.144;3.141
+172;Science;HARD;What is the most reactive group of elements in the periodic table?; | ;Alkali metals
+173;Sports;EASY;Which sport uses a net, a ball, and a racket?;Badminton | Volleyball;Badminton
+174;Technology;HARD;Which company created the first personal computer?; | ;IBM
+175;Geography;MEDIUM;Which European city is known as 'The Eternal City'?;Paris | Rome | Athens | Madrid;Rome
+176;History;EASY;Who was the first U.S. president?;George Washington | Abraham Lincoln;George Washington
+177;Music;MEDIUM;What is the term for a musical piece for one singer with instrumental accompaniment?;Opera | Sonata | Aria | Concerto;Aria
+178;Physics;MEDIUM;What is the standard acceleration due to gravity on Earth?;8.9 m/s² | 9.8 m/s² | 10.2 m/s² | 11.1 m/s²;9.8 m/s²
+179;Art;HARD;What is the name of Michelangelo’s famous sculpture of a biblical hero?; | ;David
+180;Literature;EASY;Who wrote 'Harry Potter'?;J.K. Rowling | J.R.R. Tolkien;J.K. Rowling
+181;Mathematics;EASY;What is 9 × 5?;40 | 45;45
+182;Science;HARD;What is the powerhouse of the cell?; | ;Mitochondria
+183;Sports;MEDIUM;How long is a professional boxing round?;1 min | 2 min | 3 min | 5 min;3 min
+184;Technology;HARD;Which company created the Linux operating system?; | ;Linus Torvalds
+185;Geography;EASY;Which continent is the Sahara Desert located in?;Africa | Asia;Africa
+186;History;MEDIUM;Who was the first U.S. president to resign?;Nixon | Carter | Ford | Clinton;Nixon
+187;Music;EASY;What instrument does a pianist play?;Guitar | Piano;Piano
+188;Physics;HARD;What is the formula for kinetic energy?; | ;KE = ½mv²
+189;Art;EASY;Which color do you get by mixing red and blue?;Green | Purple;Purple
+190;Literature;MEDIUM;Which book features a character named Atticus Finch?;The Great Gatsby | To Kill a Mockingbird | 1984 | Moby Dick;To Kill a Mockingbird
+191;Mathematics;HARD;What is the sum of the angles in a pentagon?; | ;540
+192;Science;EASY;What is the chemical symbol for iron?;Fe | Ir;Fe
+193;Sports;EASY;What sport uses a shuttlecock?;Tennis | Badminton;Badminton
+194;Technology;MEDIUM;What does AI stand for?;Artificial Intelligence | Automated Information | Advanced Internet | Artificial Input;Artificial Intelligence
+195;Geography;HARD;What is the capital of Mongolia?; | ;Ulaanbaatar
+196;History;HARD;Who was the first president of the United States?; | ;George Washington
+197;Music;MEDIUM;Which instrument is commonly associated with jazz?;Guitar | Trumpet | Cello | Violin;Trumpet
+198;Physics;EASY;What is the speed of light in vacuum (m/s)?;3 × 10⁸ | 2 × 10⁸;3 × 10⁸
+199;Art;MEDIUM;Which artist painted 'American Gothic'?;Grant Wood | Andy Warhol | Jackson Pollock | Georgia O’Keeffe;Grant Wood
+200;Literature;HARD;Who wrote 'War and Peace'?; | ;Leo Tolstoy
+201;Mathematics;MEDIUM;What is the cube root of 27?;2 | 3 | 4 | 5;3
+202;Science;EASY;Which part of the body is responsible for pumping blood?;Lungs | Heart;Heart
+203;Sports;HARD;Which country has won the most Olympic gold medals?; | ;USA
+204;Technology;EASY;What is the primary function of an operating system?;Manage hardware | Browse the internet;Manage hardware
+205;Geography;MEDIUM;Which country has the longest coastline?;Russia | USA | Canada | Australia;Canada
+206;History;EASY;Which ancient civilization built the pyramids?;Romans | Egyptians;Egyptians
+207;Music;HARD;What is the full name of Beethoven?; | ;Ludwig van Beethoven
+208;Physics;MEDIUM;Which fundamental force is responsible for keeping planets in orbit?;Electromagnetic | Gravity | Weak Nuclear | Strong Nuclear;Gravity
+209;Art;EASY;Which famous artist is known for 'The Scream'?;Edvard Munch | Salvador Dalí;Edvard Munch
+210;Literature;MEDIUM;Who wrote 'The Hobbit'?;J.K. Rowling | J.R.R. Tolkien | C.S. Lewis | George Orwell;J.R.R. Tolkien
+211;Mathematics;HARD;What is the logarithm base 10 of 1000?; | ;3
+212;Science;EASY;Which gas do humans exhale?;Oxygen | Carbon Dioxide;Carbon Dioxide
+213;Sports;MEDIUM;How many holes are there in a standard golf course?;9 | 18 | 27 | 36;18
+214;Technology;HARD;Which company developed the first commercial microprocessor?; | ;Intel
+215;Geography;EASY;Which country is shaped like a boot?;France | Italy;Italy
+216;History;MEDIUM;What year did World War I begin?;1912 | 1914 | 1916 | 1918;1914
+217;Music;EASY;What does a conductor use to lead an orchestra?;Microphone | Baton;Baton
+218;Physics;HARD;What is the theoretical particle that gives mass to other particles?; | ;Higgs boson
+219;Art;MEDIUM;Which artist is famous for painting melting clocks?;Picasso | Dalí | Van Gogh | Monet;Dalí
+220;Literature;HARD;Who wrote 'Ulysses'?; | ;James Joyce
+221;Mathematics;MEDIUM;If a square has a side length of 4, what is its area?;8 | 12 | 16 | 20;16
+222;Science;EASY;What organ is responsible for filtering blood?;Heart | Kidney;Kidney
+223;Sports;HARD;Which sport is known as 'The Gentleman's Game'?; | ;Cricket
+224;Technology;EASY;What does VPN stand for?;Virtual Private Network | Verified Public Network;Virtual Private Network
+225;Geography;MEDIUM;What is the capital of Canada?;Toronto | Ottawa | Vancouver | Montreal;Ottawa
+226;History;HARD;Who was the leader of the Soviet Union during WWII?; | ;Joseph Stalin
+227;Music;MEDIUM;Which famous composer wrote 'Clair de Lune'?;Beethoven | Debussy | Mozart | Chopin;Debussy
+228;Physics;EASY;What does a thermometer measure?;Temperature | Pressure;Temperature
+229;Art;HARD;Which artist painted 'The Night Watch'?; | ;Rembrandt
+230;Literature;MEDIUM;Which novel features the character Jay Gatsby?;1984 | The Great Gatsby | Catch-22 | Moby Dick;The Great Gatsby
+231;Mathematics;EASY;What is 100 divided by 4?;20 | 25;25
+232;Science;HARD;What is the most abundant metal in Earth's crust?; | ;Aluminum
+233;Sports;MEDIUM;Which country hosted the 2008 Summer Olympics?;USA | China | UK | Brazil;China
+234;Technology;HARD;Who is known as the father of the computer?; | ;Charles Babbage
+235;Geography;EASY;What is the capital of Australia?;Sydney | Canberra;Canberra
+236;History;MEDIUM;Which U.S. state was the last to join the Union?;Alaska | Hawaii | Texas | California;Hawaii
+237;Music;HARD;What is the lowest vocal range for a male singer?; | ;Bass
+238;Physics;MEDIUM;What is the SI unit of electric current?;Volt | Ampere | Watt | Ohm;Ampere
+239;Art;EASY;Which artistic movement is Salvador Dalí associated with?;Surrealism | Cubism;Surrealism
+240;Literature;HARD;Who wrote 'One Hundred Years of Solitude'?; | ;Gabriel García Márquez
+241;Mathematics;HARD;What is the formula for the circumference of a circle?; | ;2πr
+242;Science;EASY;What part of the plant conducts photosynthesis?;Roots | Leaves;Leaves
+243;Sports;EASY;Which sport is played on a diamond-shaped field?;Cricket | Baseball;Baseball
+244;Technology;MEDIUM;What is the main programming language used for iOS apps?;Swift | Java | Python | C++;Swift
+245;Geography;HARD;Which river is the longest in Europe?; | ;Volga
+246;History;EASY;Who was the first female U.S. Vice President?;Hillary Clinton | Kamala Harris;Kamala Harris
+247;Music;EASY;Which instrument has strings and a bow?;Piano | Violin;Violin
+248;Physics;HARD;What is quantum entanglement?; | ;A phenomenon where particles remain connected
+249;Literature;EASY;Who wrote 'The Chronicles of Narnia'?;J.K. Rowling | C.S. Lewis;C.S. Lewis
+250;Mathematics;MEDIUM;What is the perimeter of a square with side length 5?;10 | 15 | 20 | 25;20
+251;Science;HARD;What is the atomic number of carbon?; | ;6
+252;Sports;MEDIUM;What is the maximum score in a single frame of bowling?;100 | 200 | 300 | 400;300
+253;Technology;EASY;What company developed Windows?;Apple | Microsoft;Microsoft
+254;Geography;HARD;Which country is the largest by area?; | ;Russia
+255;History;MEDIUM;Who was the first American astronaut to orbit the Earth?;Neil Armstrong | John Glenn | Buzz Aldrin | Alan Shepard;John Glenn
+256;Music;HARD;What is the term for a gradual slowing down of tempo?; | ;Ritardando
+257;Physics;EASY;Which type of wave carries sound?;Electromagnetic | Longitudinal;Longitudinal
+258;Art;EASY;Which artist painted 'The School of Athens'?;Raphael | Michelangelo;Raphael
+259;Literature;MEDIUM;Who wrote 'Fahrenheit 451'?;George Orwell | Ray Bradbury | Aldous Huxley | H.G. Wells;Ray Bradbury
+260;Mathematics;HARD;What is the integral of x²?; | ;(1/3)x³ + C
+261;Science;EASY;What do bees collect to make honey?;Nectar | Pollen;Nectar
+262;Sports;HARD;Which country has won the most Tour de France titles?; | ;France
+263;Technology;MEDIUM;What programming language is commonly used for web development?;C++ | Java | JavaScript | Python;JavaScript
+264;Geography;EASY;Which U.S. state is known for Hollywood?;Texas | California;California
+265;History;HARD;Which battle marked the end of Napoleon’s rule?; | ;Battle of Waterloo
+266;Music;MEDIUM;Which instrument is known as the 'king of instruments'?;Piano | Organ | Violin | Cello;Organ
+267;Physics;HARD;What is the name of the phenomenon where light bends around an object?; | ;Diffraction
+268;Art;MEDIUM;Which artist is known for drip painting?;Andy Warhol | Jackson Pollock | Claude Monet | Salvador Dalí;Jackson Pollock
+269;Literature;HARD;Who wrote 'The Picture of Dorian Gray'?; | ;Oscar Wilde
+270;Mathematics;EASY;What is 5 × 5?;20 | 25;25
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+271;Sports;Easy;how are you;good | bad;bad
+1146369698;;Easy;O;QR;DJF | JF;KD
